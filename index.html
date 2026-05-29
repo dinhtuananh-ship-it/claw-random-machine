@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Máy gắp bóng random
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="title">
+            🎮 MÁY GẮP BÓNG THẦN KÌ
+        </h1>
+
+        
+
+        <textarea
+            id="names"
+            placeholder="Mỗi dòng là 1 tên...
+
+Ví dụ:
+An
+Bình
+Cường
+Dũng"
+        ></textarea>
+
+        <div class="button-group">
+
+            <button id="startBtn">
+                🎯 BẮT ĐẦU
+            </button>
+
+            <button id="shuffleNamesBtn">
+                🔀 TRỘN TÊN
+            </button>
+
+            <button id="soundToggleBtn">
+                🔊 ÂM THANH
+            </button>
+
+        </div>
+
+        <div class="machine">
+
+            <div class="machine-top"></div>
+
+            <div
+                class="claw"
+                id="claw"
+            >
+
+                <div class="rope"></div>
+
+                <div class="claw-head">
+
+                    <div class="arm left"></div>
+
+                    <div class="arm right"></div>
+
+                    <div class="center"></div>
+
+                </div>
+
+            </div>
+
+            <div
+                class="items-container"
+                id="itemsContainer"
+            ></div>
+
+        </div>
+
+    </div>
+
+
+
+    <div
+        class="winner-popup"
+        id="winnerPopup"
+    >
+
+        <div class="popup-box">
+
+            <h2>
+                🎉 CHÚC MỪNG 🎉
+            </h2>
+
+            <div
+                class="popup-name"
+                id="popupName"
+            ></div>
+
+            <button id="closePopup">
+                Đóng
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ÂM THANH -->
+
+    <audio
+        id="bgMusic"
+        loop
+        src="https://assets.mixkit.co/music/preview/mixkit-arcade-retro-game-over-213.mp3"
+    ></audio>
+
+    <audio
+        id="clickSound"
+        src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3"
+    ></audio>
+
+    <audio
+        id="grabSound"
+        src="https://assets.mixkit.co/active_storage/sfx/270/270-preview.mp3"
+    ></audio>
+
+    <audio
+        id="winSound"
+        src="https://assets.mixkit.co/active_storage/sfx/2018/2018-preview.mp3"
+    ></audio>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
